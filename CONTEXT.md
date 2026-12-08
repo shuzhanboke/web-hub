@@ -10,4 +10,5 @@
 - 交付状态：WebHub.exe 与插件 vendor 已用最新代码重打包，临时测试文件已清理
 - 打包细节：单文件 exe 每次构建用新的解压目录（APPVER 时间戳），避免双击复用旧缓存；已验证解压内容、页面和扫描
 - 注意：打包版在沙箱内读取 Tailscale 状态被系统拒绝，真实双击环境需再确认
+- GitHub：https://github.com/shuzhanboke/web-hub（私有仓库，main 已推送）
 
