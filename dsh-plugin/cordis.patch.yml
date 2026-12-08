@@ -1,0 +1,9 @@
+- insert:
+    - id: web-hub
+      name: dsh-web-hub
+      config:
+        executable: vendor/server/WebHub.exe
+        home: ''
+        autoStart: true
+        stopOnUnload: true
+        startupTimeoutMs: 25000

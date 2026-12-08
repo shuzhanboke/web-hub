@@ -1,0 +1,21 @@
+# 本地虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 打包中间产物
+build-onedir/
+dist-onedir/
+build/
+dist/
+
+# 临时文件与日志
+.tmp-*
+*.log
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
