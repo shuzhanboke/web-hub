@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Web Hub",
-    "description": "Starts the local Web Hub service and opens its console in the right Sidebar browser. Click the Web Hub button above the message box. The console lists local web services and prepares a tunnel automatically: use cpolar when already signed in, otherwise switch to and download Cloudflare, or sign in once for Tailscale. No token or executable path is required. While a tunnel is active, that service is reachable from the internet; stop it in the console when you are done. The plugin runs the bundled WebHub.exe, reads local listening ports, and stops the service it started when disabled. It sends no telemetry; network access is limited to the tunnel provider and the official Cloudflare download."
-  }
-}

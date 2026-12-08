@@ -19,3 +19,6 @@ dist/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# 插件版放在独立仓库，本地保留用于联调
+dsh-plugin/
