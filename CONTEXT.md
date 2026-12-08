@@ -12,4 +12,5 @@
 - 注意：打包版在沙箱内读取 Tailscale 状态被系统拒绝，真实双击环境需再确认
 - GitHub（exe 版）：https://github.com/shuzhanboke/web-hub（公开）
 - GitHub（插件版）：https://github.com/shuzhanboke/web-hub-dsh（公开）
+- DSH 导入格式：包根 package.json 声明 dsh.bundle.patch；添加插件可填 Git 地址、本地绝对路径或压缩包；插件仓库已补全 exports/icon/client inject，并实测 GitHub 安装成功
 
